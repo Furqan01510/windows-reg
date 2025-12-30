@@ -1,0 +1,17 @@
+Windows Registry Editor Version 5.00
+
+; Right-click inside folder
+[HKEY_CLASSES_ROOT\Directory\Background\shell\VSCode]
+@="Open with VS Code"
+"Icon"="C:\\Users\\Furqan\\AppData\\Local\\Programs\\Microsoft VS Code\\Code.exe"
+
+[HKEY_CLASSES_ROOT\Directory\Background\shell\VSCode\command]
+@="\"C:\\Users\\Furqan\\AppData\\Local\\Programs\\Microsoft VS Code\\Code.exe\" \"%V\""
+
+; Right-click on folder
+[HKEY_CLASSES_ROOT\Directory\shell\VSCode]
+@="Open with VS Code"
+"Icon"="C:\\Users\\Furqan\\AppData\\Local\\Programs\\Microsoft VS Code\\Code.exe"
+
+[HKEY_CLASSES_ROOT\Directory\shell\VSCode\command]
+@="\"C:\\Users\\Furqan\\AppData\\Local\\Programs\\Microsoft VS Code\\Code.exe\" \"%1\""
